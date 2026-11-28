@@ -15,7 +15,7 @@ how to read the ID register 0xD0 of the barometric sensor BMP280 from Bosch.
 <img class="Figure" alt="Photo of Bus Pirate v3.6 board"
   src="/dir/2026-02-buspirate/buspirate-3p6-image.jpeg"
   srcset="/dir/2026-02-buspirate/buspirate-3p6-image.jpeg 1280w,
-       /dir/2026-02-buspirate/buspirate-3p6-image-800w-compressed.jpeg 800w"
+       /dir/2026-02-buspirate/buspirate-3p6-image-800w-50compressed.jpeg 800w"
   ondblclick='window.open("/dir/2026-02-buspirate/buspirate-3p6-image.jpeg")'
   sizes="min(calc(100vw - 4rem), 25rem, 75rem)"
   loading="lazy"/>
