@@ -1,6 +1,22 @@
-rule /-800w-compressed\.jpeg$/ => ->(name) { name.sub(/-800w-compressed\.jpeg$/, '.jpeg') } do |t|
+#rule /-800w-compressed\.jpeg$/ => ->(name) { name.sub(/-800w-compressed\.jpeg$/, '.jpeg') } do |t|
+#  sh 'sips', '--resampleWidth', '800',
+#     '-s', 'format', 'jpeg',
+#     '-s', 'formatOptions', '10',
+#     t.source, '--out', t.name
+#end
+
+desc 'Compress an image: rake compress[my image.jpeg]'
+task :compress, [:source] do |_t, args|
+  out = args.source.sub(/\.jpeg$/, '') + '-800w-compressed.jpeg'
   sh 'sips', '--resampleWidth', '800',
      '-s', 'format', 'jpeg',
      '-s', 'formatOptions', '10',
-     t.source, '--out', t.name
+     args.source, '--out', out
 end
+
+# zsh does not like the [] brackets
+# have to quote:
+# rake 'compress[dir/img.jpeg]'
+#
+# use a function:
+# compress() { sips --resampleWidth 800 -s format jpeg -s formatOptions 10 "$1" --out "${1%.jpeg}-800w-compressed.jpeg"; }
