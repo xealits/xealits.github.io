@@ -142,7 +142,7 @@ title: home
     <p>
   {% assign project_slugs = '' | split: '' %}
   {% for page in site.projects %}
-    {% if page.path contains "projects" %}
+    {% if page.project_description %}
     {% assign project_title = page.title %}
     <a class="smallcaps nav" href="{{site.baseurl}}/tags.html#{{project_title | slugify}}">{{project_title}}</a>
     <br>

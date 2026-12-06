@@ -40,13 +40,15 @@
       </article>
     </section>
 
-    {% if page.path contains "projects" %}
+    {% if page.collection and page.collection == "projects" %}
+    {% assign proj_name = page.path | split: '/' | slice 2, 1 | first %}
+    {% assign proj_other_pages = site.projects | where_exp: "post", "post.project_description == nil" %}
+
     <section class="colem-8">
       Related posts:
-      {% for post in site.posts %}
-      {%- assign post_cat = post.categories | join: "/" -%}
-      {%- assign post_dir = "/" | append: post_cat | append: "/" -%}
-        {% if post_dir == page.dir %}
+
+      {% for post in proj_other_pages %}
+        {% if post.path contains proj_name %}
 
         <p>
         <a class="nav" href="{{post.url}}">{{ post.title }}</a>
