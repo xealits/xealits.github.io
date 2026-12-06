@@ -5,7 +5,6 @@ title: Bus Pirate 3.6 and I2C
 tags: electronics tools
 ---
 
-<summary>
 "The Bus Pirate is an open source hacker multi-tool that talks to electronic stuff."
 An excellent tool. The post puts together a couple basics
 of how Bus Pirate 3.6 works
@@ -19,7 +18,8 @@ how to read the ID register 0xD0 of the barometric sensor BMP280 from Bosch.
   ondblclick='window.open("/dir/2026-02-buspirate/buspirate-3p6-image.jpeg")'
   sizes="min(calc(100vw - 4rem), 25rem, 75rem)"
   loading="lazy"/>
-</summary>
+
+<!--more-->
 
 [Bus Pirate][ian_site] is a gadget that talks serial protocols, such as I2C, SPI, etc.
 You can execute arbitrary transactions or sniff the traffic on the bus.

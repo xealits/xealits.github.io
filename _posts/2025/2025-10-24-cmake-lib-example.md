@@ -5,10 +5,8 @@ title: Concise example of a CMake library package
 tags: cmake
 ---
 
-<summary>
 A quick example of a minimal CMake project with an app and a library sub-project.
 Part 1 in a series of basic CMake templates.
-</summary>
 
 <!--more-->
 

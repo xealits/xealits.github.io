@@ -5,7 +5,6 @@ title: Likely in C++
 tags: c++ cpu performance
 ---
 
-<summary>
 <a href="https://en.cppreference.com/cpp/language/attributes/likely">Attribute <code class="language-cpp highlighter-rouge">[[likely]]</code></a>
 is a good minimal example
 of how software can leverage processor features to achieve maximum performance
@@ -14,7 +13,8 @@ This post shows an example how <code>[[likely]]</code> affects
 compiled machine code,
 discusses how it improves utilisation of CPU branch predictors,
 and brings up a couple topics in C++ program design where it is useful.
-</summary>
+
+<!--more-->
 
 [The `[[likely]]` and `[[unlikely]]` attributes][likely] tell the compiler
 which outcome of a conditional branch to expect.

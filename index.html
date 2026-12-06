@@ -110,9 +110,8 @@ title: home
   </summary>
   </article>
 
-  {% for page in site.pages %}
-    {% if page.path contains 'active_projects/' %}
-    {% assign project = page %}
+  {% for project in site.projects %}
+    {% if project.path contains 'active_projects/' and project.project_description %}
     <article class="guttered colem-5">
       <hgroup>
         <h1>
@@ -123,7 +122,6 @@ title: home
     <summary>
       {{ project.excerpt }}
     </summary>
-      {{ project.excerpt }}
 
     <a class="float-right smallcaps nav" href="{{project.url}}">project page</a>
     {% if project.tags %}
@@ -143,7 +141,7 @@ title: home
   <li> Projects:
     <p>
   {% assign project_slugs = '' | split: '' %}
-  {% for page in site.pages %}
+  {% for page in site.projects %}
     {% if page.path contains "projects" %}
     {% assign project_title = page.title %}
     <a class="smallcaps nav" href="{{site.baseurl}}/tags.html#{{project_title | slugify}}">{{project_title}}</a>

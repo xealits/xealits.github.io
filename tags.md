@@ -7,33 +7,29 @@ permalink: /tags
 
 # Projects
 
+{% assign project_groups = site.projects
+    | group_by_exp: "proj", "proj.relative_path | split: '/' | slice 2, 2" %}
+
 {% assign project_slugs = '' | split: '' %}
-{% assign site_pages_sorted = site.pages | sort: "title" %}
 
-{% for page in site_pages_sorted %}
-  {% if page.path contains "projects" %}
-  {% assign project_title = page.title %}
-  {% assign project_posts = '' | split: '' %}
-  <a name="{{project_title | slugify}}"></a>
-  <a class="smallcaps nav" href="{{ page.url }}">{{project_title}}</a> - {{ page.description }}
-  {% assign project_slug = project_title | slugify %}
-  {% assign project_slugs = project_slugs | append: project_title | slugify %}
+{% for proj_group in project_groups %}
+  {% assign proj_descr_pages = proj_group.items | where: "project_description", true %}
+  {% for descr_page in proj_descr_pages %}
+  {% assign project_slugs = project_slugs | append: descr_page.title | slugify %}
+<a name="{{descr_page.title | slugify}}"></a>
+<a class="smallcaps nav" href="{{ descr_page.url }}">{{descr_page.title}}</a> - {{ descr_page.description }}
+<summary>
+{{ descr_page.excerpt }}
+</summary>
+  {% endfor %}
 
-  {%- for post in site.posts -%}
-    {% assign post_proj_name = post.categories.last | slugify %}
-    {%- if post_proj_name == project_slug -%}
-      {% assign project_posts = project_posts | push: post %}
-    {%- endif -%}
-  {%- endfor -%}
-
-  {% if project_posts.size > 0 %}
+  {% assign proj_other_pages = proj_group.items | where_exp: "post", "post.project_description == nil" %}
+  {% if proj_other_pages.size > 0 %}
 <div>
-      Related posts: {%- for post in project_posts -%}
+      Related posts: {%- for post in proj_other_pages -%}
         <span> </span> <a href="{{ post.url }}">{{ post.title }}</a>
       {%- endfor -%}
 </div>
-  {% endif %}
-
   {% endif %}
 {% endfor %}
 

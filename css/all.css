@@ -566,6 +566,11 @@ article hgroup p {
 	margin-bottom: 0;
 }
 
+article summary p {
+	margin-top: 0;
+	margin-bottom: 0;
+}
+
 article p {
 	margin-top: var(--p-margin);
 	margin-bottom: var(--p-margin);

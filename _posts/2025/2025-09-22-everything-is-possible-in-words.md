@@ -5,9 +5,7 @@ title: Possible in words
 tags: comments logic
 ---
 
-<summary>
 Words can contain any logic.
-</summary>
 
 <!--more-->
 

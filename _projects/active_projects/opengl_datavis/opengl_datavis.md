@@ -1,6 +1,7 @@
 ---
 layout: page
 title:  OpenGL lib for data visualisation
+project_description: true
 excerpt_separator: <!--more-->
 description: C++ library for working with OpenGL and data visualisation, somewhat similar to <a href="https://glumpy.readthedocs.io/en/latest/">Glumpy</a> in its object-oriented interface.
 ---

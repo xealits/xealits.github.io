@@ -5,7 +5,6 @@ title: A visit to DESY Hamburg
 tags: physics Germany
 ---
 
-<summary>
 Quite productive week in a workshop on building the future ATLAS ITk Strips detector
 <img class="Figure" alt="DESY team"
   src="/dir/2025-11-desy-workshop/photo_2025-11-11_21.58.47.jpeg"
@@ -14,7 +13,6 @@ Quite productive week in a workshop on building the future ATLAS ITk Strips dete
   ondblclick='window.open("/dir/2025-11-desy-workshop/photo_2025-11-11_21.58.47.jpeg")'
   sizes="min(calc(100vw - 4rem), 25rem, 75rem)"
   loading="lazy"/>
-</summary>
 
 <!--more-->
 

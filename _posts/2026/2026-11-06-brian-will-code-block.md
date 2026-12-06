@@ -5,7 +5,6 @@ title: C++ lambdas as Brian Will's code blocks
 tags: c++
 ---
 
-<summary>
 Back 10 years ago,
 <a href="https://www.youtube.com/@briantwill">Brian Will</a>
 made a series of YouTube videos
@@ -27,7 +26,8 @@ that were introduced in the 2011 standard.
 This post takes a look at
 how lambdas can make
 long procedures more readable and expressive.
-</summary>
+
+<!--more-->
 
 Brian Will suggested anonymous and immediately-called closure functions
 that work like the `use` block in the following pseudocode:

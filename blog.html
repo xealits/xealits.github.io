@@ -43,7 +43,9 @@
           <time datetime="{{post.date}}">
             {{post.date | date: "%Y %b %d"}}
           </time>
+          <summary>
           {{ post.excerpt }}
+          </summary>
           <div>
             {% if post.tags %}
               {%- for tag in post.tags -%} <a class="smallcaps nav tag" href="{{site.baseurl}}/tags.html#{{tag | slugify}}">#{{tag}}</a> {%- endfor -%}
