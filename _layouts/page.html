@@ -41,7 +41,7 @@
     </section>
 
     {% if page.collection and page.collection == "projects" %}
-    {% assign proj_name = page.path | split: '/' | slice 2, 1 | first %}
+    {% assign proj_name = page.path | split: '/' | slice: 2, 1 | first %}
     {% assign proj_other_pages = site.projects | where_exp: "post", "post.project_description == nil" %}
 
     <section class="colem-8">
