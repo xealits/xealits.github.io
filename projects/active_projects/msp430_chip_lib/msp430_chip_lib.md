@@ -5,6 +5,8 @@ excerpt_separator: <!--more-->
 description: <a href="https://github.com/xealits/msp430chip">C++14 library for MSP430</a> and a better workflow for embedded programming.
 ---
 
+<!--more-->
+
 Embedded programming can be quite painful.
 A lot of effort produces limited results.
 Which is not fun to do as a hobby on a weekend.

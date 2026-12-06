@@ -2,8 +2,15 @@
 layout: page
 title:  Perf records in C++
 excerpt_separator: <!--more-->
-description: <a href="https://github.com/xealits/perf_records">C++ library</a> for software performance studies.
+description: <a href="https://github.com/xealits/perf_records">C++ library</a> to log custom counters and PMU data via <code>linux/perf_event.h</code> in software performance studies.
 ---
+
+[![CDash](https://img.shields.io/badge/CDash-perf_records-blue?logo=cdash)](https://my.cdash.org/index.php?project=perf_records)
+[![GitHub CI coverage-cdash status](https://img.shields.io/github/actions/workflow/status/xealits/perf_records/coverage.yml?branch=master)](https://github.com/xealits/perf_records/actions/workflows/coverage.yml?query=branch%3Amaster)
+[![Latest GitHub Release](https://img.shields.io/github/v/release/xealits/perf_records?display_name=tag)](https://github.com/xealits/perf_records/releases/latest)
+
+<!--more-->
+
 
 [The library](https://github.com/xealits/perf_records)
 enables a typical workflow that I follow in investions of software performance.

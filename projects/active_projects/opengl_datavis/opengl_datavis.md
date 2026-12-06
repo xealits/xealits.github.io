@@ -5,6 +5,8 @@ excerpt_separator: <!--more-->
 description: C++ library for working with OpenGL and data visualisation, somewhat similar to <a href="https://glumpy.readthedocs.io/en/latest/">Glumpy</a> in its object-oriented interface.
 ---
 
+<!--more-->
+
 An upcoming library that wraps OpenGL in modern C++ with an object-oriented interface
 that is similar to the ideas of [Glumpy](https://glumpy.readthedocs.io/en/latest/).
 The goal is to make it easy to put together advanced rendering pipelines
