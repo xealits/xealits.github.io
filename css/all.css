@@ -126,9 +126,13 @@ h1, h2, h3 {
 code:not(h1 code, h2 code, h3 code, h4 code) {
 	font-size: var(--code-font-size);
 	text-align: left;
-	display: inline; /* why was it online-block? */
+	/*display: inline; why was it online-block? */
 	font-family: Courier New, Courier, monospace;
 	vertical-align: top;
+}
+
+pre {
+	overflow-x: auto;
 }
 
 /* remove the {verticle-align: top trick} for standalone code blocks
@@ -136,6 +140,8 @@ code:not(h1 code, h2 code, h3 code, h4 code) {
 pre code {
 	display: block;
 	vertical-align: baseline;
+	overflow-wrap: anywhere;
+	white-space: pre-wrap;
 }
 
 time {
