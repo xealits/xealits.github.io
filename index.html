@@ -114,14 +114,16 @@ title: home
     {% if page.path contains 'active_projects/' %}
     {% assign project = page %}
     <article class="guttered colem-5">
-    <h1>
-      {{ project.title }}
-    </h1>
+      <hgroup>
+        <h1>
+        {{ project.title }}
+        </h1>
+        <p> {{ project.description }} </p>
+      </hgroup>
     <summary>
-      {{ project.description }}
-
       {{ project.excerpt }}
     </summary>
+      {{ project.excerpt }}
 
     <a class="float-right smallcaps nav" href="{{project.url}}">project page</a>
     {% if project.tags %}

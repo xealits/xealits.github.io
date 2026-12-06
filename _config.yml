@@ -27,8 +27,11 @@ url: "https://toldaiev.net" # the base hostname & protocol for your site, e.g. h
 twitter_username:
 github_username:  xealits
 
-# excerpt_separator: <!--more-->
+excerpt_separator: "<!--more-->"
 page_excerpts: true # this thing does not work in Jekyll 4.3.2
+collections:
+  projects:          # folder name without underscore: _mydocs
+    output: true
 
 defaults:
   -

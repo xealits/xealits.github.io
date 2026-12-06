@@ -556,6 +556,16 @@ article.full {
 	padding-bottom: 4rem;
 }
 
+hgroup p {
+	margin-top: 0;
+	margin-bottom: 0;
+}
+
+article hgroup p {
+	margin-top: 0;
+	margin-bottom: 0;
+}
+
 article p {
 	margin-top: var(--p-margin);
 	margin-bottom: var(--p-margin);
