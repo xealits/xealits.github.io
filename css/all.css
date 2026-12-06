@@ -511,6 +511,19 @@ article {
 }
 
 
+/* full size images etc */
+.full-bleed {
+  max-width: 100vw;
+  margin-left: 50%;
+  transform: translateX(-50%);
+}
+
+/* full size images etc */
+.preview .full-bleed {
+  max-width: 100%;
+  margin-left: 0;
+  transform: translateX(0%);
+}
 
 /*
 article:hover {
@@ -654,18 +667,20 @@ article :is(ol, ul) :is(li, p) {
 	z-index: 1;
 }
 
-.tweet img { width: 100%; }
+/*.tweet img { max-width: 100%; }*/
 
 img.Figure { width: 100%; }
 
+/*
 .post .tweet img {
   width: auto;
-  /* calculate current margin on the page
-  margin-right: calc((100vw - 25rem) / 2); */
   --margin-width: calc((100vw - 25rem) / 2);
   position: relative;
   left: calc(0px - var(--margin-width) - var(--gutter-width));
 }
+*/
+  /* calculate current margin on the page
+  margin-right: calc((100vw - 25rem) / 2); */
 
 /* hierarchy and fonts */
 .tweet {

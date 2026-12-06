@@ -73,7 +73,7 @@
     </section>
     {% endif %}
 
-    {% if page.tags %}
+    {% if page.tags and page.tags.size > 0 %}
     <section class="colem-8" id="tags">
       Tags:
       {% for tag in page.tags %}

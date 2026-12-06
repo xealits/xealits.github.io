@@ -22,6 +22,7 @@ title: home
 <link href='/css/all.css' rel='stylesheet' type='text/css'>
 <link href='/css/syntax_highlighting.css' rel='stylesheet' type='text/css'>
 <link href='/css/index.css' rel='stylesheet' type='text/css'>
+    <link href='https://fonts.googleapis.com/css?family=Oswald' rel='stylesheet' type='text/css'>
 
 <link rel="icon" type="image/x-icon" sizes="any" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon_16x16.png">
@@ -57,7 +58,7 @@ title: home
   <h1 class="leave-a-line"><a name="news"></a><a class="internal" href="#news">News</a></h1>
 
   {% for post in site.posts limit:3 %}
-  <article class="guttered colem-5">
+  <article class="guttered colem-5 preview">
   <a name="{{post.title | slugify}}"></a>
   {% if post.layout != "tweet" %}
   <h1>
@@ -89,7 +90,7 @@ title: home
 
   <article class="guttered colem-5 leave-a-line">
     <nav>
-      <a href="/blog">Previous posts.</a>
+      <a href="/blog">All posts.</a>
     </nav>
   </article>
 </section>
@@ -112,7 +113,7 @@ title: home
 
   {% for project in site.projects %}
     {% if project.path contains 'active_projects/' and project.project_description %}
-    <article class="guttered colem-5">
+    <article class="guttered colem-5 preview">
       <hgroup>
         <h1>
         {{ project.title }}

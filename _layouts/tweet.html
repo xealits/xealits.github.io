@@ -27,7 +27,7 @@
 
     <section class="post colem-8" id="content">
       <div class="tweet">
-        {{ page.content }}
+        {{ page.content | split: site.excerpt_separator | last }}
       </div>
 
       <time class="post-meta" datetime="{{page.date}}">
@@ -50,7 +50,7 @@
     </section>
     {% endif %}
 
-    {% if page.tags %}
+    {% if page.tags and page.tags.size > 0 %}
     <section class="colem-8" id="tags">
       Tags:
       {% for tag in page.tags %}
