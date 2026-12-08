@@ -146,9 +146,13 @@ pre code {
 
 time {
 	font-family: Helvetica, Arial, sans-serif;
-	font-weight: bold;
 	font-variant: small-caps;
 	font-variant-numeric: tabular-nums;
+	text-transform: lowercase;
+}
+
+hgroup time {
+	font-weight: bold;
 }
 
 kbd {

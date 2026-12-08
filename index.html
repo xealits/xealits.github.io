@@ -59,6 +59,7 @@ title: home
 
   {% for post in site.posts limit:3 %}
   <article class="guttered colem-5 preview">
+  <hgroup>
   <a name="{{post.title | slugify}}"></a>
   {% if post.layout != "tweet" %}
   <h1>
@@ -68,6 +69,7 @@ title: home
   <time datetime="{{post.date}}">
     {{post.date | date: "%Y %b %d"}}
   </time>
+  </hgroup>
   <summary class="{{ post.layout }}">
   {{ post.excerpt }}
   </summary>
@@ -131,15 +133,20 @@ title: home
       {{ descr_page.excerpt }}
     </summary>
 
+    <a class="float-right smallcaps nav" href="{{descr_page.url}}">project page</a>
+
+    {% if descr_page.tags %}
+    {%- for tag in descr_page.tags -%} <a class="smallcaps tag nav" href="{{site.baseurl}}/tags.html#{{tag | slugify}}">#{{tag}}</a> {%- endfor -%}
+    {% endif %}
+
     {% assign related_posts = proj_group.items | where_exp: "post", "post.project_description == nil" %}
     {% if related_posts and related_posts.size > 0 %}
       {% assign latest_post = related_posts | sort: "date" | last %}
   Latest related post:<br><a href="{{ latest_post.url }}">{{ latest_post.title }}</a>
-    {% endif %}
-
-    <a class="float-right smallcaps nav" href="{{descr_page.url}}">project page</a>
-    {% if descr_page.tags %}
-    {%- for tag in descr_page.tags -%} <a class="smallcaps tag nav" href="{{site.baseurl}}/tags.html#{{tag | slugify}}">#{{tag}}</a> {%- endfor -%}
+      <br>
+      <time datetime="{{latest_post.date}}">
+        {{latest_post.date | date: "%Y %b %d"}}
+      </time>
     {% endif %}
 
     </article>
