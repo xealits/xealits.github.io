@@ -3,7 +3,9 @@ layout: page
 title:  Modern C++ for programming Ti MSP430
 project_description: true
 excerpt_separator: <!--more-->
-description: <a href="https://github.com/xealits/msp430chip">C++14 library for MSP430</a> and a better workflow for embedded programming.
+description: <a href="https://github.com/xealits/msp430chip">GitHub/msp430chip</a><br> C++14 library for MSP430 and a better workflow for embedded programming.
+repo_name: GitHub/msp430chip
+repo_url: https://github.com/xealits/msp430chip
 ---
 
 <!--more-->

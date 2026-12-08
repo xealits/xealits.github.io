@@ -2,7 +2,9 @@
 layout: page
 title:  Perf records in C++
 project_description: true
-description: <a href="https://github.com/xealits/perf_records">Single-header C++ library</a> for recording custom counters and <code>linux/perf_event.h</code> PMU data in software performance studies.
+description: <a href="https://github.com/xealits/perf_records">GitHub/perf_records</a><br> Single-header C++ library for recording custom counters and <code>linux/perf_event.h</code> PMU data in software performance studies.
+repo_name: GitHub/perf_records
+repo_url: https://github.com/xealits/perf_records
 ---
 
 [![Latest GitHub Release](https://img.shields.io/github/v/release/xealits/perf_records?display_name=tag)](https://github.com/xealits/perf_records/releases/latest)

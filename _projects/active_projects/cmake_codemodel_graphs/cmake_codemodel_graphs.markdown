@@ -3,7 +3,9 @@ layout: page
 title:  CMake codemodel graphs
 excerpt_separator: <!--more-->
 project_description: true
-description: <a href="https://github.com/xealits/cmake_graph_tests">A prototype Python project</a> that makes useful graphs of C++ CMake projects from the codemodel info provided by the <a href="https://cmake.org/cmake/help/latest/manual/cmake-file-api.7.html#object-kind-codemodel">CMake file API</a>.  It handles clusters of dense dependencies among CMake targets.
+description: <a href="https://github.com/xealits/cmake_graph_tests">GitHub/cmake_graph_tests</a><br> A prototype Python project that makes useful graphs of C++ CMake projects from the codemodel info provided by the <a href="https://cmake.org/cmake/help/latest/manual/cmake-file-api.7.html#object-kind-codemodel">CMake file API</a>.  It handles clusters of dense dependencies among CMake targets.
+repo_name: GitHub/cmake_graph_tests
+repo_url: https://github.com/xealits/cmake_graph_tests
 ---
 
 <!--more-->

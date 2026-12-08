@@ -40,7 +40,8 @@
         <article class="post-meta preview">
           {% if post.layout != "tweet" %}
           <h1>
-            <a class="nav" href="{{ post.url }}">{{ post.title }}</a>
+            <!--<a class="nav" href="{{ post.url }}">{{ post.title }}</a>-->
+            {{ post.title }}
           </h1>
           {% endif %}
           <time datetime="{{post.date}}">
@@ -52,6 +53,8 @@
           <div>
             {% if post.layout == "tweet" %}
             <a class="nav smallcaps float-right" href="{{post.url}}">tweet page</a>
+            {% else %}
+            <a class="nav smallcaps float-right" href="{{post.url}}">full post</a>
             {% endif %}
             {% if post.tags %}
               {%- for tag in post.tags -%} <a class="smallcaps nav tag" href="{{site.baseurl}}/tags.html#{{tag | slugify}}">#{{tag}}</a> {%- endfor -%}
