@@ -21,6 +21,15 @@ how to read the ID register 0xD0 of the barometric sensor BMP280 from Bosch.
 
 <!--more-->
 
+![Photo of the backside of the Bus Pirate v3.6 board](/dir/2026-02-buspirate/buspirate-3p6-image-backside.jpeg){:
+  srcset="/dir/2026-02-buspirate/buspirate-3p6-back-image.jpeg 1280w,
+          /dir/2026-02-buspirate/buspirate-3p6-back-image-800w-50compressed.jpeg 800w"
+  ondblclick='window.open("/dir/2026-02-buspirate/buspirate-3p6-back-image.jpeg")'
+  sizes="min(calc(100vw - 4rem), 25rem, 75rem)"
+  loading="lazy"
+  class="Figure"
+}
+
 [Bus Pirate][ian_site] is a gadget that talks serial protocols, such as I2C, SPI, etc.
 You can execute arbitrary transactions or sniff the traffic on the bus.
 There are legacy versions of the device, [like 3][seeed_3p6] and 4.
